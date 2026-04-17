@@ -1,0 +1,1 @@
+pterodactyl使ってpythonしか実行できないホストで無理やりubuntu動かしてVPS化するプログラム
