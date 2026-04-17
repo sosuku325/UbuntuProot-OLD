@@ -20,11 +20,11 @@ except ImportError:
     import paramiko
 
 
-PORT = 2235
+PORT = 1111  #ここでポート変えて
 TTYD_INTERNAL_PORT = 17620
-SSH_USER = "root"
-SSH_PASS = "rootpas"
-CUSTOM_USER = "sosuku"
+SSH_USER = "root" 
+SSH_PASS = "password" #パスワード
+CUSTOM_USER = "sosuku" #これユーザー
 MAX_CONNECTIONS = 50
 PROXY_TIMEOUT = 600
 PEEK_TIMEOUT = 3.0
