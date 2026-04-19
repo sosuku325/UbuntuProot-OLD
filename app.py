@@ -648,7 +648,7 @@ def bootstrap():
     threading.Thread(target=monitor_ttyd, args=(proc_holder,), daemon=True).start()
 
     log("=" * 55)
-    log(f"  HOST: 115.179.85.114")
+    log(f"  HOST: 115.179.85.114") #自分のIPに置き換えて下も同じで。
     log(f"  PORT: {PORT}")
     log(f"  Web:  http://115.179.85.114:{PORT}/")
     log(f"  SSH:  ssh {SSH_USER}@115.179.85.114 -p {PORT}")
