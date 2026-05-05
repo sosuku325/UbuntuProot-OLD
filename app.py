@@ -39,13 +39,12 @@ SETUP_MARKER = os.path.join(ROOTFS_PATH, ".setup_done")
 
 ARCH = platform.machine()
 
-# x86とarmだけ対応、それ以外は諦める
 if ARCH == "x86_64":
     PROOT_URL = "https://proot.gitlab.io/proot/bin/proot"
     ROOTFS_URL = "https://cdimage.ubuntu.com/ubuntu-base/releases/22.04/release/ubuntu-base-22.04-base-amd64.tar.gz"
     TTYD_URL = "https://github.com/tsl0922/ttyd/releases/download/1.7.3/ttyd.x86_64"
 elif ARCH in ("aarch64", "arm64"):
-    PROOT_URL = "https://proot.gitlab.io/proot/bin/proot"
+    PROOT_URL = "https://proot.gitlab.io/proot/bin/proot-aarch64" 
     ROOTFS_URL = "https://cdimage.ubuntu.com/ubuntu-base/releases/22.04/release/ubuntu-base-22.04-base-arm64.tar.gz"
     TTYD_URL = "https://github.com/tsl0922/ttyd/releases/download/1.7.3/ttyd.aarch64"
 else:
