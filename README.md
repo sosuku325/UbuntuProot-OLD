@@ -2,5 +2,5 @@ pterodactyl使ってpythonしか実行できないホストで無理やりubuntu
 README書くのめんどくさいので自分で環境構築頑張ってください。
 
 
-# 最新版
+# 最新版　｜　Latest version
 https://github.com/sosuku325/UbuntuProot-v2
