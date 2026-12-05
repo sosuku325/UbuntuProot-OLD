@@ -3,4 +3,4 @@ README書くのめんどくさいので自分で環境構築頑張ってくだ�
 
 
 # 最新版　｜　Latest version
-https://github.com/sosuku325/UbuntuProot-v2
+https://github.com/sosuku325/UbuntuProot-Lastest
